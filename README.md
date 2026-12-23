@@ -1,40 +1,21 @@
 # Abdelrahman Alnaqeeb
 
-Final-year aerospace engineering student at Zewail City of Science and Technology (B.Sc. expected June 2027). I work on guidance and control and on optimization: optimal control and mean-field games, PDE-constrained and topology optimization, and CFD.
+Final-year aerospace engineering student at the University of Science and Technology at Zewail City, Egypt (B.Sc. expected June 2027). I work on control theory and optimization: optimal control, mean-field games, topology optimization and celestial mechanics.
 
-- **Thesis:** mean-field-game guidance of a fixed-wing responder fleet, with a JAX solver stack and selected invariants proved in Lean 4
-- **Research internship:** CFD and machine learning at Lotus Power, on adjoint-based topology optimization of dryer airflow
-- **AIAA:** Vice Chair and co-founder of the AIAA student branch at Zewail City
+[Portfolio](https://naqeeb1124.github.io/abdelrahman-portfolio/) · [Google Scholar](https://scholar.google.com/citations?user=TrZ9bRgAAAAJ) · [ORCID](https://orcid.org/0009-0001-2983-8320)
 
-## Research
+## Preprint
 
-| Repository | What it is |
-|---|---|
-| [counter-swarm-defense](https://github.com/Naqeeb1124/counter-swarm-defense) | Thesis: mean-field-game planner (HJB and Fokker-Planck solvers with adjoints, in JAX), 6-DOF fixed-wing model with trim and linearization, Lean 4 + Mathlib formalization |
-| [conjunction_ce](https://github.com/Naqeeb1124/conjunction_ce) | Game theory for space traffic coordination: can satellite operators learn a coordinator's correlated-equilibrium maneuver recommendations from past conjunctions? |
+**Concave four-body relative equilibria are unstable, and Moeckel's conjecture holds for four bodies** (2026)
 
-## Aerospace and control projects
+[Paper](https://doi.org/10.5281/zenodo.24788414) · [Code and certificates](https://github.com/Naqeeb1124/moeckel-four-body) · [Summary of the proof](https://naqeeb1124.github.io/abdelrahman-portfolio/projects/31-moeckel-four-body/)
+
+## Repositories
 
 | Repository | What it is |
-|---|---|
-| [juice-trajectory](https://github.com/Naqeeb1124/juice-trajectory) | Reconstruction of ESA's JUICE cruise: SPICE ephemeris, Lambert arcs with deep-space maneuvers, `fmincon`, flyby feasibility checks |
-| [cubesat-adcs](https://github.com/Naqeeb1124/cubesat-adcs) | 1U CubeSat attitude control: B-dot detumbling, quaternion PD pointing, nadir tracking, Simulink models generated from code |
-| [satellite-bracket-topopt](https://github.com/Naqeeb1124/satellite-bracket-topopt) | Stress-constrained topology optimization of a satellite bracket: SIMP, adjoint sensitivities, MMA |
-| [cold-plate-topopt](https://github.com/Naqeeb1124/cold-plate-topopt) | Copper cold plate for 350 W: ten fin concepts ranked, channel layout from adjoint topology optimization |
-| [active-suspension-lqr](https://github.com/Naqeeb1124/active-suspension-lqr) | Quarter-car active suspension: pole placement and LQR against ISO 8608 roads, with an interactive animation |
-| [robotic-arm-3dof](https://github.com/Naqeeb1124/robotic-arm-3dof) | 3-DOF arm: analytical kinematics, MATLAB digital twin driving Arduino hardware, laser-cut structure |
-
-## Software
-
-| Repository | What it is |
-|---|---|
-| [aiaa-zewail](https://github.com/Naqeeb1124/aiaa-zewail) | Website of the AIAA student branch at Zewail City ([live](https://aiaa-zewail.vercel.app)) |
+| --- | --- |
+| [moeckel-four-body](https://github.com/Naqeeb1124/moeckel-four-body) | Code and certificates for the computer-assisted proof of Moeckel's conjecture for four bodies |
+| [conjunction_ce](https://github.com/Naqeeb1124/conjunction_ce) | Correlated-equilibrium maneuver recommendations for satellite conjunctions, learned from past events |
 | [airfoil-generator-solidworks](https://github.com/Naqeeb1124/airfoil-generator-solidworks) | NACA airfoil coordinates in the curve format SolidWorks imports |
-
-## Tools
-
-Python (JAX, NumPy, SciPy), MATLAB and Simulink, Lean 4, ANSYS Fluent, SolidWorks, LaTeX.
-
-## Contact
-
-[Portfolio](https://naqeeb1124.github.io/abdelrahman-portfolio/) · abdelrahmanalnaqeeb@gmail.com
+| [aiaa-zewail](https://github.com/Naqeeb1124/aiaa-zewail) | Website of the AIAA student branch at Zewail City |
+| [abdelrahman-portfolio](https://github.com/Naqeeb1124/abdelrahman-portfolio) | Source of my engineering portfolio |
