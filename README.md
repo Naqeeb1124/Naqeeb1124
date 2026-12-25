@@ -17,6 +17,7 @@ Final-year aerospace engineering student at the University of Science and Techno
 | [moeckel-four-body](https://github.com/Naqeeb1124/moeckel-four-body) | Code and certificates for the computer-assisted proof of Moeckel's conjecture for four bodies |
 | [conjunction_ce](https://github.com/Naqeeb1124/conjunction_ce) | Correlated-equilibrium maneuver recommendations for satellite conjunctions, learned from past events |
 | [juice-trajectory](https://github.com/Naqeeb1124/juice-trajectory) | ESA JUICE's gravity-assist cruise to Jupiter, designed from physics in MATLAB and flown in Simulink |
+| [cubesat-adcs](https://github.com/Naqeeb1124/cubesat-adcs) | Attitude determination and control for a 1U CubeSat, and a bound on how fast magnetic detumbling can be |
 | [airfoil-generator-solidworks](https://github.com/Naqeeb1124/airfoil-generator-solidworks) | NACA airfoil coordinates in the curve format SolidWorks imports |
 | [aiaa-zewail](https://github.com/Naqeeb1124/aiaa-zewail) | Website of the AIAA student branch at Zewail City |
 | [abdelrahman-portfolio](https://github.com/Naqeeb1124/abdelrahman-portfolio) | Source of my engineering portfolio |
